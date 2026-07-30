@@ -1,0 +1,6 @@
+{
+  "name": "White Coat Planning Onboarding",
+  "description": "Onboarding flow for White Coat Planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
